@@ -1,0 +1,25 @@
+#include<stdio.h>
+struct Student 
+ {
+    char usn [10];
+    char name [100];
+    int roll_number ;
+    int total_marks;
+ };
+ int main()
+ { 
+     struct Student s1;
+     printf("Enter the usn of the Student: ");
+     scanf("%s",&s1.usn);
+     printf("Enter the name of the Student: ");
+     scanf("%s",&s1.name);
+     printf("Enter the roll number of the Student: ");
+     scanf("%d",&s1.roll_number);
+     printf("Enter the tota_marks obtained of the Student: ");
+     scanf("%d",&s1.total_marks);
+     printf(" -: STUDENT DETAILS :-\n ");
+     printf("Student usn : %s\n",s1.usn);
+     printf("Student name : %s\n",s1.name);
+     printf("Student roll_number : %d\n",s1.roll_number);
+     printf("Student total_marks : %d\n",s1.total_marks);
+ }
